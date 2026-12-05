@@ -9,7 +9,7 @@ import seaborn as sns
 
 st.set_page_config(page_title="Plotting data")
 st.title('Analytics')
-new_df=pd.read_csv('C:/Users/harsh/Downloads/real-estate-app/datasets/data_viz1.csv')
+new_df = pd.read_csv('datasets/data_viz1.csv')
 
 with open('C:/Users/harsh/Downloads/real-estate-app/datasets/feature_text.pkl','rb') as file:
     feature_text=pickle.load(file)
