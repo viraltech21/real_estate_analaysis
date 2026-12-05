@@ -11,7 +11,7 @@ st.set_page_config(page_title="Plotting data")
 st.title('Analytics')
 new_df = pd.read_csv('datasets/data_viz1.csv')
 
-with open('C:/Users/harsh/Downloads/real-estate-app/datasets/feature_text.pkl','rb') as file:
+with open('datasets/feature_text.pkl', 'rb') as file:
     feature_text=pickle.load(file)
 
 group_df = new_df.groupby('sector')[
